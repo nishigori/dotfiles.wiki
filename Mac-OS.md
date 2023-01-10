@@ -1,0 +1,4 @@
+* Switch Ctrl <-> Caps Lock: `System Preferences > Keyboard > Modifier Keys...`
+* Disable Search man Page Index in Terminal `System Preferences > Keyboard > Shortcuts > Services`
+    * Fix conflict for Intellij IDEA action of Find Action
+* ⌘英かな: https://ei-kana.appspot.com/ (not managed by homebrew)
