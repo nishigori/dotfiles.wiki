@@ -1,1 +1,0 @@
-![](./img/mycat1.gif)
