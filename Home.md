@@ -1,5 +1,5 @@
 Welcome to the dotfiles wiki!
 
-* [MacOS]()
+* [Mac OS]()
 * [Alfread]()
 * [Firefox]()
