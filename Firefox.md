@@ -35,9 +35,9 @@ EOT
 
 # about:addons
 
-## Most Recent Tab > Preferences
+## Most Recent Tab
 
-﻿Keyboard shortcut: `MacCtrl+9` (<C-,>) as switch back to recently selected tab.
+At Preferences, ﻿Keyboard shortcut: `MacCtrl+9` (<C-,>) as switch back to recently selected tab.
 
 ## Tree Style Tab
 
