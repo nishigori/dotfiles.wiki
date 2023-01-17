@@ -10,6 +10,8 @@
     * from [Simple Tab Groups](https://addons.mozilla.org/ja/firefox/addon/simple-tab-groups/)
 * `privacy.resistFingerprinting.block_mozAddonManager` to **true**
     * from trydactyl work on addons.mozilla.org
+* `privacy.userContext.enabled` to **true**
+    * from trydactyl work on container tabs
 
 # Hide Top tab-bar(s)
 
