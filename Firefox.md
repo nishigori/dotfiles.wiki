@@ -1,11 +1,3 @@
-# about:config
-
-written in .mozilla/firefox/user.js, use Makefile
-
-# Hide Top tab-bar(s)
-
-written in .mozilla/firefox/user.js, use Makefile
-
 # about:addons
 
 ## Most Recent Tab
@@ -31,3 +23,12 @@ At Preferences, ﻿Keyboard shortcut: `MacCtrl+9` (<C-,>) as switch back to rece
 custom-style-rules (https://github.com/piroor/treestyletab/wiki/Code-snippets-for-custom-style-rules#for-version-2x)
 
 raw code at [.config/firefox/addons/treestyletab.css](https://github.com/nishigori/dotfiles/blob/main/.config/firefox/addons/treestyletab.css)
+
+# about:config
+
+written in .mozilla/firefox/user.js, use Makefile
+
+# Hide Top tab-bar(s)
+
+written in .mozilla/firefox/user.js, use Makefile
+
